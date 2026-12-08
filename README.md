@@ -64,6 +64,6 @@ Edit content in the Rich Text Editor inside the `EditForm`, then submit. Validat
 ## See also
 
 - [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
-- [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
+- [Documentation](https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/getting-started-with-server-app)
 
 >Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-rich-text-editor) page.
