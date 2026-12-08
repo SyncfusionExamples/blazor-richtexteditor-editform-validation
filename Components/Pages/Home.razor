@@ -1,4 +1,4 @@
-﻿@page "/"
+@page "/"
 
 @using Syncfusion.Blazor.RichTextEditor
 @using System.ComponentModel.DataAnnotations;
@@ -24,7 +24,7 @@
     {
         [Required]
         [MinLength(20, ErrorMessage = "Please enter at least 20 characters.")]
-        public string Description { get; set; }
+        public string? Description { get; set; }
     }
 
     private FormModel Model = new FormModel();

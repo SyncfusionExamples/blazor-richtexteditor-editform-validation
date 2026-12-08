@@ -13,7 +13,7 @@ This sample shows how to integrate the Blazor Rich Text Editor with `EditForm` t
 
 ## Prerequisites
 
-- .NET 8.0 SDK
+- .NET 10.0 SDK
 - Visual Studio 2022+ or VS Code
 - Syncfusion license (if required by NuGet packages)
 
